@@ -21,5 +21,3 @@ function codex-unarchive
         codex unarchive "$id"
     end
 end
-
-funcsave codex-unarchive
