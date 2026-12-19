@@ -18,6 +18,7 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("flameshot")
   hl.exec_cmd("fcitx5")
   hl.exec_cmd("syncthing --no-browser")
+  hl.exec_cmd("bitwarden")
   hl.exec_cmd("systemctl --user start hyprpolkitagent.service")
 end)
 
